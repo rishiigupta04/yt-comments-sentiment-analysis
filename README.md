@@ -661,12 +661,6 @@ data/
 
 ---
 
-# 👨‍💻 Author
-
-## Rishiraj Gupta
-
-M.Sc. Data Science
-
 CommentSense was built as an end-to-end NLP and MLOps project demonstrating:
 
 ✅ Traditional NLP Baselines
